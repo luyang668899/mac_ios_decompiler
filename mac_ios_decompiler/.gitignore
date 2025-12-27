@@ -1,0 +1,35 @@
+# Virtual Environment
+env/
+venv/
+.env/
+*.egg-info/
+
+# Python compiled files
+*.pyc
+__pycache__/
+
+# macOS system files
+.DS_Store
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build files
+build/
+dist/
+
+# Configuration files with secrets
+.env
+.secrets
